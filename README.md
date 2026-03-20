@@ -1,6 +1,6 @@
 # Proiect POO 2026 - Management Centre de Date
 
-#### Mihut Maria-Emilia 321CA
+#### Mihut Maria-Emilia
 
 ## Ce face aplicatia
 
